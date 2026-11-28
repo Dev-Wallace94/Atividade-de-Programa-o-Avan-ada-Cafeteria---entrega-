@@ -2,8 +2,8 @@
 
 **Vídeo da entrega:** adicionar o link após a gravação pelo grupo.
 
-- **Aluno:** Wallace Paiva Sobral
-- **Aluno:** Farid Hassanzare
+- **Aluno:** Wallace Paiva Sobral -  RGM: 45428026 - Documentação / Frontend / Senha 
+- **Aluno:** Farid Hassanzare - RGM: 04613079-9 - API / Validação / Banco
 
 Projeto full stack para estudo, organizado em três pacotes:
 
