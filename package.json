@@ -1,0 +1,12 @@
+{
+  "name": "atividade-programacao-avancada-cafeteria",
+  "private": true,
+  "workspaces": ["shared", "api", "frontend"],
+  "scripts": {
+    "dev": "concurrently \"npm --workspace api run dev\" \"npm --workspace frontend run dev\"",
+    "db:migrate": "npm --workspace api run db:migrate",
+    "db:seed": "npm --workspace api run db:seed",
+    "build": "npm run build --workspaces"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}

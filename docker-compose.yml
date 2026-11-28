@@ -1,0 +1,18 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: atividade-cafeteria-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: cafeteria
+      POSTGRES_PASSWORD: cafeteria_dev
+      POSTGRES_DB: cafeteria
+    ports: ["5433:5432"]
+    volumes: [cafeteria_data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cafeteria -d cafeteria"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  cafeteria_data:
