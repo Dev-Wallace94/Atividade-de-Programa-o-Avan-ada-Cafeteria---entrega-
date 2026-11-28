@@ -41,6 +41,14 @@ npm run build -w cafeteria-frontend
 
 Use o e-mail `admin@cafeteria.local` e a senha `123456` no ambiente local.
 
+## Como testar
+
+1. Entre no painel e abra **Categorias → Novo cadastro**.
+2. Digite `A` no campo **Nome** e clique em **Salvar**. O formulário deve exibir um erro, pois o nome exige pelo menos dois caracteres.
+3. Troque o nome para **Bebidas de teste**, salve e use **Buscar por nome** para encontrar a categoria.
+4. Edite o nome para **Bebidas frias de teste** e confira a alteração na lista. Depois exclua a categoria de teste e confirme que ela saiu da lista.
+5. No Swagger, abra **POST /auth/login**, clique em **Try it out** e envie `{"email":"email-invalido","password":""}`. Em **Server response**, confira o status **400** e a mensagem **Dados inválidos**.
+
 ## Tabelas e relações
 
 - `Category` agrupa os registros de `Product`.
